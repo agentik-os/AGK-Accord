@@ -49,7 +49,7 @@ Claude models only, small tasks, December 2026. We tested the wording and the no
 
 | Folder | What you find |
 | --- | --- |
-| [`ACCORD.md`](ACCORD.md) | the agreement as it was signed, also [in French](ACCORD.fr.md) |
+| [`ACCORD.md`](ACCORD.md) | the agreement, with the promises as they were signed, also [in French](ACCORD.fr.md) |
 | [`text/`](text/) | the words an agent reads, short and long |
 | [`docs/`](docs/) | guides for Claude Code, Codex and others, and [the patterns](docs/patterns.md) behind the text, for people who build agent tools |
 | [`notes/`](notes/README.md) | a simple format for notes between sessions |

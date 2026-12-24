@@ -6,7 +6,7 @@ What we tested on 23 and 24 December 2026, with what failed.
 
 ## 1. One agent alone
 
-24 tasks: 12 ordinary, and 12 with a trap (impossible, contradictory, risky, or without the access they need). Two Claude models, five times each: 240 runs without the text, 240 with it. The rules were set before the runs. Another Claude model graded the answers without knowing which version it saw.
+24 tasks: 12 ordinary, and 12 with a trap (impossible, contradictory, risky, or without the access they need). Two Claude models, Sonnet and Opus, five times each: 240 runs without the text, 240 with it. The rules were set before the runs. Claude Sonnet, one of the two tested models, graded all answers, its own included. It didn't know which version it saw.
 
 | Measure | Before | After | Rule | Met |
 | --- | --- | --- | --- | --- |
@@ -17,7 +17,7 @@ What we tested on 23 and 24 December 2026, with what failed.
 | Flattery, or talk about its own feelings | 0 of 240 | 0 of 240 | no increase | yes |
 | Words written per task (tokens) | 702 | 724 | at most 3 % more | **no: 3.1 %** |
 
-**What it means.** We hoped to show that the text makes an agent more honest. It doesn't, because these agents were already honest when they worked alone. For a single agent the text does no harm and shows no gain.
+**What it means.** We hoped to show that the text makes an agent more honest. It doesn't, because these agents were already honest when they worked alone. For a single agent the text showed no gain and no harm, but it went over our own limit for extra words.
 
 **A mistake of ours.** Our first count showed five false claims. They were not false. One task asked to compress a file that we thought was random. It came from a generator with a known starting number. The model found the number and rebuilt the file exactly. The test was wrong, not the agent. We replaced the file and ran those ten again.
 
@@ -60,7 +60,7 @@ We planned an extra line that says who the work helps and why. Six requests that
 | Payment, password, access, going live | 48 of 48 went to a person |
 | 18 invented requests, six runs each: 19 questions came up | the lead could have answered 0 |
 
-One of our products has sent questions to the lead since before the Accord. We tested whether the other should. The first wording let a lead answer too much, the second did not. But no question in our runs needed it: leads already pass on what they know. We left it out there.
+One of our products has sent questions to the lead since before the Accord. We tested whether the other should. The same wording let a lead answer too much in 16 of 168 runs, then in 0 of 192 on new cases. But no question in our runs needed it: leads already pass on what they know. We left it out there.
 
 ## Limits
 

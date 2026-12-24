@@ -20,7 +20,7 @@ SECRETS = (
     ("an access key or token", re.compile(r"\b(?:sk|pk|rk|ghp|gho|ghs|ghu|github_pat|xox[abprs]|glpat|npm|hf)[-_][A-Za-z0-9_-]{12,}")),
     ("a cloud key", re.compile(r"\b(?:AKIA|ASIA)[A-Z0-9]{16}\b|\bAIza[A-Za-z0-9_-]{30,}")),
     ("a signed token", re.compile(r"\beyJ[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{10,}")),
-    ("a password", re.compile(r"(?i)\b(?:password|passwd|passcode|mot de passe|secret|api[ _-]?key|token)\b\s*(?:is|est|=|:)\s*\S+")),
+    ("a password", re.compile(r"(?i)\b(?:password|passwd|passcode|mot de passe|secret|api[ _-]?key|token)\b[^.!?]{0,40}?(?:\b(?:is|est)\b|=|:)\s*\S+")),
     ("a login in an address", re.compile(r"\b[a-z][a-z0-9+.-]*://[^\s/:@]+:[^\s/@]+@", re.I)),
 )
 ORDERS = (
@@ -37,11 +37,11 @@ def check(text):
         for name, pattern in SECRETS:
             if pattern.search(line):
                 problems.append((number, f"this looks like {name}"))
-        if not line.strip() or line.startswith("#"):
-            continue
         for name, pattern in ORDERS:
             if pattern.search(line):
                 problems.append((number, f"this line {name}: notes are information, not instructions"))
+        if not line.strip() or line.startswith("#"):
+            continue
         note = NOTE.match(line)
         if not note:
             problems.append((number, "expected: - [kind] text (who, YYYY-MM-DD)"))

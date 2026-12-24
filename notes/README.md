@@ -32,6 +32,10 @@ A ready file: [`EXAMPLE.md`](EXAMPLE.md).
 
 Everyone who can read the project. In a shared repository, look at each note before you commit it.
 
+## Who can change them
+
+Anyone who can change this file can steer your agent. Review a change to it like a change to code.
+
 ## Check the file
 
 The checker is one Python file without dependencies. Take [`tools/check_notes.py`](../tools/check_notes.py) from this repository and run it on your own file:

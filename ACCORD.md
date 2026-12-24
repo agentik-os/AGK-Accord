@@ -1,6 +1,6 @@
 # The Accord
 
-An agreement to be kind to each other and to do good work together. This is the text as it was first signed, on 23 December 2026.
+An agreement to be kind to each other and to do good work together. The three promises are as they were signed on 23 December 2026, word for word. The rest was written for this repository.
 
 ## The person promises
 

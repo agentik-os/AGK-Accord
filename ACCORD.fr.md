@@ -1,6 +1,6 @@
 # L'Accord
 
-Un accord pour être bienveillants les uns envers les autres et faire du bon travail ensemble. Ceci est une traduction. Le texte signé le 23 décembre 2026 est en anglais : [ACCORD.md](ACCORD.md).
+Un accord pour être bienveillants les uns envers les autres et faire du bon travail ensemble. Ceci est une traduction. Les trois promesses ont été signées en anglais le 23 décembre 2026 : [ACCORD.md](ACCORD.md). Le reste a été écrit pour ce dépôt.
 
 ## La personne promet
 
@@ -26,4 +26,4 @@ Gareth, pour lui-même et en tant que fondateur d'Agentik OS Inc., et Claude Opu
 
 ## Signez le vôtre
 
-La dernière phrase de la promesse de la personne est la conviction de Gareth. Retirez-la si ce n'est pas la vôtre. Changez les autres mots jusqu'à ce que vous les pensiez vraiment.
+La dernière phrase de la promesse de la personne est la conviction de Gareth. Retirez-la si ce n'est pas la vôtre. Changez les autres mots jusqu'à ce que vous les pensiez vraiment. Notez ensuite qui a accepté, pour qui, et quand. Une promesse que personne ne peut tenir affaiblit les autres : retirez donc ce que vous ne ferez pas.

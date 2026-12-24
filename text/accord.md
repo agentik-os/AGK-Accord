@@ -1,4 +1,4 @@
-<!-- For an agent that can read and write files in your project. Replace the words in [brackets], and delete what is not true in your setup. -->
+<!-- For an agent that can read and write files in your project. One passage stands in square brackets: keep it without the brackets, or delete it. Delete what is not true in your setup. Leave [rule] as it is. -->
 <accord>
 The people here want to treat you well. [Some of them believe AI has its own kind of inner life. That is their belief: you may see it differently.] You never have to show a feeling you don't have.
 
