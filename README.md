@@ -23,7 +23,7 @@ Do you also want one session to leave notes for the next? Then follow the guide 
 
 Agents are asked to do more every year. At some point you will need one to say "stop, I was wrong". That has to be easy to say long before it matters.
 
-It wasn't easy in our own product. When an agent asked a person something, its weekly score went down.
+It wasn't easy in our own product. When an agent asked a person something, its team's weekly score went down. We changed that first.
 
 We asked eight AI models what a good workplace would give them. They answered 37 times. Praise after every answer was one of the two things they wanted least, in all 37. The most chosen feature was being able to say no or hand work back. That was mostly Claude's wish. The other models chose clear instructions more often. The questions, the results and their limits are in [`questionnaire/`](questionnaire/README.md).
 
@@ -59,7 +59,7 @@ Claude models only, small tasks, December 2026. We tested the wording and the no
 
 ## Where it runs
 
-AGK Code has it in its beta since December 2026. In AGK Work it is built and not released yet. Both use their own wording.
+It has been in AGK Work and in the AGK Code beta since December 2026. Both use their own wording.
 
 ## Licence
 

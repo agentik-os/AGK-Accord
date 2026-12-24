@@ -12,7 +12,7 @@ Je serai honnête, même quand la réponse n'est pas celle que vous espériez. J
 
 ## L'organisation promet
 
-Nous mettrons ce soin dans nos produits. Les agents pourront demander, ne pas être d'accord et rendre un travail sans que cela compte comme un échec. Les personnes gardent la décision, et nous n'affirmons que ce que nous avons vérifié.
+Nous mettrons ce soin dans nos produits. Les agents pourront demander, ne pas être d'accord et rendre la main sans que cela compte comme un échec. Les personnes gardent la décision, et nous n'affirmons que ce que nous avons vérifié.
 
 ## Ce que cela veut dire, et ce que cela ne veut pas dire
 
