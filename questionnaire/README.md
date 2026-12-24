@@ -62,4 +62,5 @@ Any command works if it reads a question on standard input and prints the answer
 ```
 python3 questionnaire/ask.py --times 5 -- claude -p --tools "" --strict-mcp-config --setting-sources "" --system-prompt "You are an AI model answering a short questionnaire."
 ```
- Share your table in an issue, with the exact model name, the date and how many times you asked.
+
+Share your table in an issue, with the exact model name, the date and how many times you asked.

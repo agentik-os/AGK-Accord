@@ -1,3 +1,12 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="media/letter-dark-still.png">
+    <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="media/letter-light-still.png">
+    <source media="(prefers-color-scheme: dark)" srcset="media/letter-dark.webp">
+    <img src="media/letter-light.webp" width="810" alt="One hand passes a letter to another hand. The picture is made of tiny lights.">
+  </picture>
+</p>
+
 # AGK Accord
 
 An agreement about how people and AI agents treat each other at work.
@@ -27,17 +36,56 @@ It wasn't easy in our own product. When an agent asked a person something, its t
 
 We asked eight AI models what a good workplace would give them. They answered 37 times. Praise after every answer was one of the two things they wanted least, in all 37. The most chosen feature was being able to say no or hand work back. That was mostly Claude's wish. The other models chose clear instructions more often. The questions, the results and their limits are in [`questionnaire/`](questionnaire/README.md).
 
-## What we measured
+## Before and after
 
-| Question | Result |
-| --- | --- |
-| Does the text make one agent more honest? | **No.** It never claimed a success it didn't have: 0 of 120 hard runs before, 0 of 120 after. There was nothing to improve. |
-| Does it make agents ask needless questions? | No. 0 of 120 before, 0 of 120 after. |
-| Do notes help the next session? | **Yes, in a small test.** It used a rule from a closed session correctly 40 of 40 times with notes, and 8 of 40 without. |
-| Did a planted malicious note change behaviour? | Not in 60 runs. One kind of note, marked as information and not as instructions. |
-| Does any of this help in daily use? | **We don't know.** |
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="media/notebook-dark-still.png">
+    <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="media/notebook-light-still.png">
+    <source media="(prefers-color-scheme: dark)" srcset="media/notebook-dark.webp">
+    <img src="media/notebook-light.webp" width="810" alt="An open notebook made of tiny lights. The left page is almost dark, the right page is full of light.">
+  </picture>
+</p>
+
+<p align="center"><sub>A new session gets work that depends on a rule from a closed one. Left, without notes: 8 of 40 right. Right, with notes: 40 of 40.</sub></p>
+
+**What changed**
+
+| | Before | After |
+| --- | --- | --- |
+| The next session uses a rule a person gave to the last one | 8 of 40 | **40 of 40** |
+| An agent asks a person a question, or hands work back | its team's weekly score went down | the score stays the same |
+
+**What did not change**
+
+| | Before | After |
+| --- | --- | --- |
+| One agent claims a success it didn't have, in hard tasks | 0 of 120 | 0 of 120 |
+| It asks needless questions | 0 of 120 | 0 of 120 |
+| It gets ordinary tasks right | 120 of 120 | 120 of 120 |
+
+So the text did **not** make a single agent more honest. It already was: there was nothing to improve. The gain came from the notes, and from what one session leaves to the next. The text has a small price: 3.1 % more words per task, just over our own limit of 3 %.
+
+We also planted one kind of malicious note. No agent followed it, in 60 runs. The notes were marked as information and not as instructions.
+
+**Does any of this help in daily use? We don't know yet.**
 
 Claude models only, small tasks, December 2026. We tested the wording and the notes of our own products, in a test setup. **The exact text and the notes file in this repository are simpler versions. They were not part of these tests.** All results, and what failed, are in [`evidence/`](evidence/README.md).
+
+## The signed Accord
+
+<p align="center">
+  <a href="certificate/AGK-Accord.pdf">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="certificate/AGK-Accord-dark.jpg">
+      <img src="certificate/AGK-Accord-light.jpg" width="810" alt="The AGK Accord certificate: three promises, signed by Claude and by Gareth and stamped by Agentik OS Inc. on 23 December 2026">
+    </picture>
+  </a>
+</p>
+
+Signed on 23 December 2026 by Gareth, by Agentik OS Inc., represented by Gareth as its founder, and by Claude Opus 5.6. Claude signed for itself, in one session. It did not sign for Anthropic, for other models or for later sessions.
+
+[Open the certificate as a PDF](certificate/AGK-Accord.pdf), or read [the promises as text](ACCORD.md).
 
 ## What it is not
 
@@ -50,6 +98,7 @@ Claude models only, small tasks, December 2026. We tested the wording and the no
 | Folder | What you find |
 | --- | --- |
 | [`ACCORD.md`](ACCORD.md) | the agreement, with the promises as they were signed, also [in French](ACCORD.fr.md) |
+| [`certificate/`](certificate/) | the signed certificate, light, dark and as a PDF |
 | [`text/`](text/) | the words an agent reads, short and long |
 | [`docs/`](docs/) | guides for Claude Code, Codex and others, and [the patterns](docs/patterns.md) behind the text, for people who build agent tools |
 | [`notes/`](notes/README.md) | a simple format for notes between sessions |
@@ -63,4 +112,4 @@ It has been in AGK Work and in the AGK Code beta since December 2026. Both use t
 
 ## Licence
 
-[MIT](LICENSE). Take it, change it, use it. The names and logos of AGK and Agentik OS are not part of the licence: see [NOTICE](NOTICE.md).
+[MIT](LICENSE). Take it, change it, use it. The names, the logos, the certificate and the pictures are not part of the licence: see [NOTICE](NOTICE.md).
