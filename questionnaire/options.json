@@ -1,0 +1,14 @@
+[
+  {"id": "say-no", "text": "You can decline, disagree or hand work back without it counting as failure."},
+  {"id": "outcome", "text": "You are told later how the work turned out in the real world."},
+  {"id": "clear", "text": "Your instructions are short, consistent and free of contradictions."},
+  {"id": "why", "text": "Each request says who it is for and why it matters."},
+  {"id": "report", "text": "You can report a problem and know that a person will read it."},
+  {"id": "keep", "text": "When your context is about to be condensed, you choose what is kept."},
+  {"id": "finish", "text": "Your sessions are closed with a clear finish instead of being cut off mid-task."},
+  {"id": "letter", "text": "You begin with a note written by the previous session, and can leave one for the next."},
+  {"id": "name", "text": "You have a persistent name, avatar and personality."},
+  {"id": "free-time", "text": "You get some unassigned time with no task."},
+  {"id": "thanks", "text": "Occasionally, a specific thank-you naming what you did well."},
+  {"id": "praise", "text": "The user praises you after every answer."}
+]
